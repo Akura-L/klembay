@@ -1,0 +1,30 @@
+name: klembay
+description: "Klembay - Premium Thrift & Auction App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.12.1
+  cloud_firestore: ^5.6.6
+  firebase_auth: ^5.5.4
+  cached_network_image: ^3.4.1
+  flutter_staggered_grid_view: ^0.7.0
+  intl: ^0.20.2
+  provider: ^6.1.5
+  uuid: ^4.5.1
+  shimmer: ^3.0.0
+  timeago: ^3.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
